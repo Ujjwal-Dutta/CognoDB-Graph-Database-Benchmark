@@ -15,6 +15,26 @@ The **same dataset and relationship workload** were used across all five graph d
 4. 🟣 ArangoDB
 5. 🟡 FalkorDB
 
+# 🚀 CognoDB Graph Database Benchmark
+
+A reproducible performance benchmark comparing **CognoDB, Neo4j, Memgraph,
+ArangoDB, and FalkorDB** using a common social-network graph workload.
+
+The benchmark evaluates:
+
+- 📥 Data ingestion
+- 🕸️ 1-hop, 2-hop and 3-hop traversal
+- 🔎 Point lookup
+- ⚡ Indexed lookup
+- 📊 Aggregation
+- 🔀 Concurrent mixed workloads
+- 📈 P50 / P95 latency
+- 🚀 Throughput
+- 💻 Resource characteristics
+
+The objective is to provide a transparent, workload-specific comparison
+under documented experimental conditions.
+
 ### 📁 Dataset Files
 
 The dataset used for the benchmark is included in the repository under [`datasets/`](datasets/):
@@ -27,6 +47,7 @@ datasets/
 
 * `benchmark_nodes_398187.csv` contains the **398,187 Person nodes**.
 * `benchmark_relationships_300000.csv` contains the **300,000 FOLLOWS relationships**.
+
 
 ### 🔬 Reproducibility
 
