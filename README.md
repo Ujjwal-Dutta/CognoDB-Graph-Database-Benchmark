@@ -65,4 +65,15 @@ To reproduce the experiments:
 
 📘 **[View the Complete Benchmark Report](Reports/CognoDB_Final_Performance_Benchmark_Report.docx)**
 
+### ⚙️ Installation
+
+Clone the repository and install the required Python dependencies:
+
+```bash
+git clone https://github.com/Ujjwal-Dutta/CognoDB-Graph-Database-Benchmark.git
+cd CognoDB-Graph-Database-Benchmark
+pip install -r requirements.txt
+
+
 Using the same dataset, workload size, and benchmark methodology across all five databases helps maintain consistency in the experimental comparison.
+
