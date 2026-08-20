@@ -1,0 +1,2 @@
+platform,workload,workers,requests,total_time_sec,qps
+ArangoDB,concurrent_read,10,100,2.6868078959960258,37.21888719659618

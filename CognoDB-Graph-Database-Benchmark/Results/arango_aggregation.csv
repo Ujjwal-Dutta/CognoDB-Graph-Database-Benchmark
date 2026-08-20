@@ -1,0 +1,2 @@
+platform,workload,p50_ms,p95_ms,iterations
+ArangoDB,aggregation,397.8037735032558,795.1512439976796,100

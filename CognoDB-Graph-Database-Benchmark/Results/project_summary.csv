@@ -1,0 +1,6 @@
+Metric,Value
+Databases benchmarked,5
+Person nodes,398187
+FOLLOWS relationships,300000
+Traversal workloads,"1-hop, 2-hop, 3-hop"
+Latency statistics,p50 and p95

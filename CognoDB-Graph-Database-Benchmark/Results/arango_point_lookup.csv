@@ -1,0 +1,2 @@
+platform,workload,p50_ms,p95_ms,iterations
+ArangoDB,point_lookup,210.5052875012916,220.12227500090376,100
