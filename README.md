@@ -40,5 +40,8 @@ To reproduce the experiments:
 4. 🗄️ Configure the required graph-database connections.
 5. ▶️ Execute the benchmark workflow using the same dataset.
 6. 📈 Compare the generated results using the files in `results/`.
+## 📄 Full Benchmark Report
+
+📘 **[View the Complete Benchmark Report](Reports/CognoDB_Final_Performance_Benchmark_Report.docx)**
 
 Using the same dataset, workload size, and benchmark methodology across all five databases helps maintain consistency in the experimental comparison.
